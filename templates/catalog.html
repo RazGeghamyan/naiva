@@ -31,7 +31,7 @@
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-10">
             {% for template in templates %}
             <div class="bg-white rounded-[20px] p-2 border border-nudeBeige/40 transition-all duration-400 hover:-translate-y-2 hover:shadow-xl group">
-                <a href="/invite/{{ template.demo_slug }}" class="block relative h-[160px] md:h-[400px] overflow-hidden rounded-[15px]">
+                <a href="/invite/{{ template.demo_slug }}" target="_blank" class="block relative h-[160px] md:h-[400px] overflow-hidden rounded-[15px]">
                     <img src="{{ template.image_url }}" alt="{{ template.name }}"
                          class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     <div class="absolute inset-0 bg-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
@@ -48,10 +48,9 @@
                                 class="border border-nudeBeige text-goldAccent py-2 rounded-full text-[10px] md:text-xs uppercase tracking-widest hover:bg-goldAccent hover:text-white transition-all">
                             Պատվիրել
                         </button>
-                        <a href="/invite/{{ template.demo_slug }}"
-                           class="bg-[#445E3F] text-white py-2 rounded-full text-[10px] md:text-xs uppercase tracking-widest hover:bg-[#354a32] hover:shadow-lg transition-all">
-                            Դիտել
-                        </a>
+                            <a href="/invite/{{ template.demo_slug }}" target="_blank" class="bg-[#445E3F] text-white py-2 rounded-full text-[10px] md:text-xs uppercase tracking-widest hover:bg-[#354a32] hover:shadow-lg transition-all">
+                                Դիտել
+                            </a>
                     </div>
                 </div>
             </div>
